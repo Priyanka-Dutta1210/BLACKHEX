@@ -17,6 +17,16 @@
 
 ---
 
+```text
+ ____  _        _    ____ _  ___   _ _______  __
+| __ )| |      / \  / ___| |/ / | | | ____\ \/ /
+|  _ \| |     / _ \| |   | ' /| |_| |  _|  \  /
+| |_) | |___ / ___ \ |___| . \|  _  | |___ /  \
+|____/|_____/_/   \_\____|_|\_\_| |_|_____/_/\_\
+
+    PASSWORD SECURITY ENGINE // v0.1.0
+```
+
 ## Overview
 
 **BLACKHEX** is a lightweight, cyberpunk-inspired password security toolkit built with Python. It evaluates password strength, identifies security weaknesses, estimates password entropy, and generates cryptographically secure passwords through an interactive command-line interface.
