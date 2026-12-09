@@ -1,15 +1,9 @@
 
 <div align="center">
 
-```text
- ____  _        _    ____ _  ___   _ _______  __
-| __ )| |      / \  / ___| |/ / | | | ____\ \/ /
-|  _ \| |     / _ \| |   | ' /| |_| |  _|  \  /
-| |_) | |___ / ___ \ |___| . \|  _  | |___ /  \
-|____/|_____/_/   \_\____|_|\_\_| |_|_____/_/\_\
+# B L A C K H E X
 
-    PASSWORD SECURITY ENGINE // v0.1.0
-```
+### Password Security Engine
 
 *"Weakness is a vulnerability."*
 
