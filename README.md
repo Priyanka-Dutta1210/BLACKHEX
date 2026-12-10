@@ -275,6 +275,16 @@ Distributed under the MIT License.
 
 See the [LICENSE](LICENSE) file for more information.
 
+
+## Acknowledgements
+
+BLACKHEX uses a common-password wordlist sourced from the
+[SecLists](https://github.com/danielmiessler/SecLists)
+project for offline dictionary-based password detection.
+
+All credit for the original dataset belongs to its
+respective contributors.
+
 ---
 
 <div align="center">
